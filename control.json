@@ -1,4 +1,9 @@
-"paid": true,
-"start": "2026-12-12",
-"trialDays": 0,
-"newUserDays": 0,
+{
+  "paid": true,
+  "start": "2026-12-12",
+  "trialDays": 0,
+  "newUserDays": 0,
+  "whatsapp": "07806367856",
+  "price": "الاشتراك 40,000 دينار لكل 6 أشهر",
+  "message": ""
+}
