@@ -1,9 +1,12 @@
 {
-  "paid": true,
-  "start": "2026-12-12",
-  "trialDays": 0,
-  "newUserDays": 0,
+  "paid": false,
+  "start": "",
+  "trialDays": 30,
+  "newUserDays": 7,
   "whatsapp": "07806367856",
-  "price": "الاشتراك 40,000 دينار لكل 6 أشهر",
-  "message": ""
+  "card": "7050488480",
+  "plans": [[3, 20000], [6, 40000], [12, 75000]],
+  "price": "",
+  "message": "",
+  "revoked": []
 }
